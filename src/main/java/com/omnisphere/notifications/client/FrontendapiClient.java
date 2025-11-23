@@ -10,7 +10,7 @@ public class FrontendapiClient {
 
     public String fetchFrontendapi(String id) {
         return client.get()
-                .uri("/frontendapi/" + id)
+                .uri("/v2/frontendapi/" + id)
                 .retrieve()
                 .bodyToMono(String.class)
                 .block();
